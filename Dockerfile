@@ -10,7 +10,7 @@ RUN mv /app/src/demented/build/libs/*-boot.jar app.jar \
 
 FROM ghcr.io/theborakompanioni/java-healthcheck:master@sha256:2421f2124482223f8548c74a03df06bcf6aba47c7cc74dd91ae3c8db1ed20e35 AS healthcheck
 
-FROM azul/zulu-openjdk-alpine:21.0.12.1-jre-headless@sha256:a31131cca7e34fceefb578a1c26e568caa2f8619deb5ce612c54afcb2def52e2
+FROM azul/zulu-openjdk-alpine:21.0.13.1-jre-headless@sha256:0751dd3fbfe81b77a888e680b58478ba96c2926a5bbb9b1f0c58d1921b4e13a9
 
 RUN addgroup --system --gid 1000 app \
   && adduser --system --uid 1000 --ingroup app --disabled-password app
