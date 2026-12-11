@@ -1,4 +1,4 @@
-FROM gradle:9.7-jdk21-alpine@sha256:28f07fd25275b0a696c12e0ee9ca50bd3dc0345b696b8cfcdca84fc3806c3db9 AS builder
+FROM gradle:9.9-jdk21-alpine@sha256:0fc337f6b63a01c3f3dc26b7b4cf8d540578e28d07b157d1aee7e0cfb9c8ac1f AS builder
 WORKDIR /app/src
 
 COPY ./ ./
